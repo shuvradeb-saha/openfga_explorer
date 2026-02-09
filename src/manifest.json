@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "OpenFGA Explorer",
+  "version": "1.0.1",
+  "description": "A Chrome extension for exploring OpenFGA authorization models",
+  "action": {
+    "default_title": "OpenFGA Explorer"
+  },
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://localhost/*",
+    "https://*/*"
+  ],
+  "content_scripts": [
+    {
+      "js": [
+        "assets/content-DS1JwNX5.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "icons/fga_explorer_logo_16.png",
+    "48": "icons/fga_explorer_logo_48.png",
+    "128": "icons/fga_explorer_logo_128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "assets/content-DS1JwNX5.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ]
+}
