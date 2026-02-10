@@ -4,7 +4,8 @@
   "version": "1.0.1",
   "description": "A Chrome extension for exploring OpenFGA authorization models",
   "action": {
-    "default_title": "OpenFGA Explorer"
+    "default_title": "OpenFGA Explorer",
+    "default_popup": "popup.html"
   },
   "background": {
     "service_worker": "service-worker-loader.js",
@@ -43,7 +44,8 @@
         "<all_urls>"
       ],
       "resources": [
-        "assets/content-DS1JwNX5.js"
+        "assets/*",
+        "icons/*"
       ],
       "use_dynamic_url": false
     }
