@@ -1,0 +1,1 @@
+import{d as o,j as r,T as t,O as n,P as a}from"./Popup-C1oxB9Ze.js";const e=document.getElementById("root");if(!e)throw new Error("Root container not found");const s=o.createRoot(e);s.render(r.jsx(t,{children:r.jsx(n,{children:r.jsx("div",{className:"bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100",children:r.jsx(a,{})})})}));
